@@ -1,6 +1,6 @@
 # Library Management System
 
-This is library management system project. Demonstrates OOP principles, SOLID design, design patterns (Observer, Factory, Strategy), clean  architecture, and extensible service design.
+This is a library management system project. Demonstrates OOP principles, SOLID design, design patterns (Observer, Factory, Strategy), clean  architecture, and extensible service design.
 
 ---
 
